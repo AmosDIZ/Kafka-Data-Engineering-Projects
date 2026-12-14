@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local database and producer state
+*.sqlite3
+*.db
+
+# Credentials
+.env
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+
+# IDE
+.vscode/
+
+# Local logs
+*.log
+
+# Employee source data
+project_1/*.csv
